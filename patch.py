@@ -59,8 +59,9 @@ SRC = {
                   units=(0x913D0, 0x99600),
                   # menu labels and weapon names (plain latin-1, no length): the US ones are the
                   # JP ones, the PAL FR has its own (CARTE, OBJETS, Pistolet...). (JP start, JP
-                  # end, start here) of the pointer tables: the menu entries and the options EXIT
-                  labels=[(0x96558, 0x97B50, 0x99DAC), (0x128420, 0x128424, 0x12BAFC)]),
+                  # end, start here) of the pointer tables: menu entries, options words, options menu
+                  labels=[(0x96558, 0x97B50, 0x99DAC), (0xA5238, 0xA5258, 0xA87C8),
+                          (0x128410, 0x128464, 0x12BAEC)]),
 }
 
 # in JP the item name comes first ("<item>を入手した") so we write our own
